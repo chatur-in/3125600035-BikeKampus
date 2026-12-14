@@ -1,0 +1,30 @@
+BikeKampus: Sistem Penyewaan Sepeda Kampus
+==========================================
+
+=== Pendaftaran ===
+Terdaftar: Mahasiswa Budi (M001)
+Terdaftar: Umum Pak Andi (U001)
+
+=== Bukti polymorphism (dynamic dispatch) ===
+SB-01 biaya 2 jam: Rp10000
+SL-01 biaya 2 jam: Rp20000
+
+=== Alur penyewaan dan pengembalian ===
+Sewa: TRX-001 | Budi | SB-01 | durasi 2 jam | total Rp8000 | dibayar Rp0 | DISEWA
+Kembali: TRX-001 | Budi | SB-01 | durasi 2 jam | total Rp13000 | dibayar Rp0 | SELESAI
+Bayar Rp13000 -> lunas? true
+Bayar Rp10000 -> lunas? false
+Bayar Rp20000 -> lunas? true
+TRX-002 | Pak Andi | SL-01 | durasi 3 jam | total Rp30000 | dibayar Rp30000 | LUNAS
+
+=== Kondisi stasiun ===
+Stasiun: Pos Parkir Kampus
+  - Sepeda Biasa SB-01 [tersedia]
+  - Sepeda Listrik SL-01 [tersedia]
+
+=== Pengujian: sepeda yang sedang disewa ===
+Gagal sewa: Sepeda SB-01 tidak tersedia
+
+=== Notifikasi (interface) ===
+[Notifikasi] Halo Budi, ingat mengembalikan sepeda tepat waktu.
+[Notifikasi] Halo Pak Andi, batas waktu pengembalian sepeda Anda segera tiba.
